@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Miller AI — Restaurant",
+    "slug": "miller-ai-restaurant",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#3ab96a"
+    },
+    "ios": {
+      "bundleIdentifier": "co.uk.milleraidelivery.restaurant"
+    },
+    "android": {
+      "package": "co.uk.milleraidelivery.restaurant",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#3ab96a"
+      }
+    },
+    "plugins": [
+      "expo-notifications",
+      "expo-asset"
+    ]
+  }
+}
